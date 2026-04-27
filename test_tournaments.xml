@@ -1,0 +1,290 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tournaments>
+  <tournament>
+    <tournament_name>Wimbledon 2025</tournament_name>
+    <held_on>2025-07-14T00:00:00</held_on>
+    <sport_name>Теннис</sport_name>
+    <winner_full_name>Novak Djokovic</winner_full_name>
+    <prize_amount>1000.0</prize_amount>
+    <winner_earnings>600.0</winner_earnings>
+  </tournament>
+
+  <tournament>
+    <tournament_name>World Cup Final</tournament_name>
+    <held_on>2025-12-18T00:00:00</held_on>
+    <sport_name>Футбол</sport_name>
+    <winner_full_name>Lionel Messi</winner_full_name>
+    <prize_amount>5000.0</prize_amount>
+    <winner_earnings>3000.0</winner_earnings>
+  </tournament>
+
+  <tournament>
+    <tournament_name>US Open 2025</tournament_name>
+    <held_on>2025-09-01T00:00:00</held_on>
+    <sport_name>Теннис</sport_name>
+    <winner_full_name>Carlos Alcaraz</winner_full_name>
+    <prize_amount>2500.0</prize_amount>
+    <winner_earnings>1500.0</winner_earnings>
+  </tournament>
+
+  <tournament>
+    <tournament_name>Boxing Night</tournament_name>
+    <held_on>2025-05-20T00:00:00</held_on>
+    <sport_name>Бокс</sport_name>
+    <winner_full_name>Oleksandr Usyk</winner_full_name>
+    <prize_amount>8000.0</prize_amount>
+    <winner_earnings>4800.0</winner_earnings>
+  </tournament>
+
+  <tournament>
+    <tournament_name>Chess Masters</tournament_name>
+    <held_on>2025-03-10T00:00:00</held_on>
+    <sport_name>Шахматы</sport_name>
+    <winner_full_name>Magnus Carlsen</winner_full_name>
+    <prize_amount>1200.0</prize_amount>
+    <winner_earnings>720.0</winner_earnings>
+  </tournament>
+
+  <tournament>
+    <tournament_name>Australian Open 2025</tournament_name>
+    <held_on>2025-01-26T00:00:00</held_on>
+    <sport_name>Теннис</sport_name>
+    <winner_full_name>Jannik Sinner</winner_full_name>
+    <prize_amount>3000.0</prize_amount>
+    <winner_earnings>1800.0</winner_earnings>
+  </tournament>
+
+  <tournament>
+    <tournament_name>Roland Garros 2025</tournament_name>
+    <held_on>2025-06-08T00:00:00</held_on>
+    <sport_name>Теннис</sport_name>
+    <winner_full_name>Rafael Nadal</winner_full_name>
+    <prize_amount>2800.0</prize_amount>
+    <winner_earnings>1680.0</winner_earnings>
+  </tournament>
+
+  <tournament>
+    <tournament_name>Champions League Final</tournament_name>
+    <held_on>2025-05-31T00:00:00</held_on>
+    <sport_name>Футбол</sport_name>
+    <winner_full_name>Kylian Mbappe</winner_full_name>
+    <prize_amount>7000.0</prize_amount>
+    <winner_earnings>4200.0</winner_earnings>
+  </tournament>
+
+  <tournament>
+    <tournament_name>Europa League Final</tournament_name>
+    <held_on>2025-05-21T00:00:00</held_on>
+    <sport_name>Футбол</sport_name>
+    <winner_full_name>Erling Haaland</winner_full_name>
+    <prize_amount>4500.0</prize_amount>
+    <winner_earnings>2700.0</winner_earnings>
+  </tournament>
+
+  <tournament>
+    <tournament_name>NBA Finals</tournament_name>
+    <held_on>2025-06-20T00:00:00</held_on>
+    <sport_name>Баскетбол</sport_name>
+    <winner_full_name>Stephen Curry</winner_full_name>
+    <prize_amount>6000.0</prize_amount>
+    <winner_earnings>3600.0</winner_earnings>
+  </tournament>
+
+  <tournament>
+    <tournament_name>EuroBasket Cup</tournament_name>
+    <held_on>2025-09-15T00:00:00</held_on>
+    <sport_name>Баскетбол</sport_name>
+    <winner_full_name>Luka Doncic</winner_full_name>
+    <prize_amount>3500.0</prize_amount>
+    <winner_earnings>2100.0</winner_earnings>
+  </tournament>
+
+  <tournament>
+    <tournament_name>Volleyball Nations League</tournament_name>
+    <held_on>2025-07-05T00:00:00</held_on>
+    <sport_name>Волейбол</sport_name>
+    <winner_full_name>Bartosz Kurek</winner_full_name>
+    <prize_amount>2200.0</prize_amount>
+    <winner_earnings>1320.0</winner_earnings>
+  </tournament>
+
+  <tournament>
+    <tournament_name>World Volleyball Cup</tournament_name>
+    <held_on>2025-10-02T00:00:00</held_on>
+    <sport_name>Волейбол</sport_name>
+    <winner_full_name>Wilfredo Leon</winner_full_name>
+    <prize_amount>2600.0</prize_amount>
+    <winner_earnings>1560.0</winner_earnings>
+  </tournament>
+
+  <tournament>
+    <tournament_name>Formula Grand Prix</tournament_name>
+    <held_on>2025-04-13T00:00:00</held_on>
+    <sport_name>Автоспорт</sport_name>
+    <winner_full_name>Max Verstappen</winner_full_name>
+    <prize_amount>9000.0</prize_amount>
+    <winner_earnings>5400.0</winner_earnings>
+  </tournament>
+
+  <tournament>
+    <tournament_name>Monaco Racing Cup</tournament_name>
+    <held_on>2025-05-25T00:00:00</held_on>
+    <sport_name>Автоспорт</sport_name>
+    <winner_full_name>Lewis Hamilton</winner_full_name>
+    <prize_amount>8500.0</prize_amount>
+    <winner_earnings>5100.0</winner_earnings>
+  </tournament>
+
+  <tournament>
+    <tournament_name>UFC Main Event</tournament_name>
+    <held_on>2025-08-16T00:00:00</held_on>
+    <sport_name>ММА</sport_name>
+    <winner_full_name>Islam Makhachev</winner_full_name>
+    <prize_amount>7500.0</prize_amount>
+    <winner_earnings>4500.0</winner_earnings>
+  </tournament>
+
+  <tournament>
+    <tournament_name>Fight Championship</tournament_name>
+    <held_on>2025-11-09T00:00:00</held_on>
+    <sport_name>ММА</sport_name>
+    <winner_full_name>Khabib Nurmagomedov</winner_full_name>
+    <prize_amount>9500.0</prize_amount>
+    <winner_earnings>5700.0</winner_earnings>
+  </tournament>
+
+  <tournament>
+    <tournament_name>Swimming World Cup</tournament_name>
+    <held_on>2025-07-22T00:00:00</held_on>
+    <sport_name>Плавание</sport_name>
+    <winner_full_name>Caeleb Dressel</winner_full_name>
+    <prize_amount>1800.0</prize_amount>
+    <winner_earnings>1080.0</winner_earnings>
+  </tournament>
+
+  <tournament>
+    <tournament_name>European Swimming Open</tournament_name>
+    <held_on>2025-08-03T00:00:00</held_on>
+    <sport_name>Плавание</sport_name>
+    <winner_full_name>Adam Peaty</winner_full_name>
+    <prize_amount>1600.0</prize_amount>
+    <winner_earnings>960.0</winner_earnings>
+  </tournament>
+
+  <tournament>
+    <tournament_name>Running Marathon</tournament_name>
+    <held_on>2025-04-27T00:00:00</held_on>
+    <sport_name>Лёгкая атлетика</sport_name>
+    <winner_full_name>Eliud Kipchoge</winner_full_name>
+    <prize_amount>2000.0</prize_amount>
+    <winner_earnings>1200.0</winner_earnings>
+  </tournament>
+
+  <tournament>
+    <tournament_name>Diamond League</tournament_name>
+    <held_on>2025-09-10T00:00:00</held_on>
+    <sport_name>Лёгкая атлетика</sport_name>
+    <winner_full_name>Armand Duplantis</winner_full_name>
+    <prize_amount>3200.0</prize_amount>
+    <winner_earnings>1920.0</winner_earnings>
+  </tournament>
+
+  <tournament>
+    <tournament_name>Hockey Winter Cup</tournament_name>
+    <held_on>2025-02-12T00:00:00</held_on>
+    <sport_name>Хоккей</sport_name>
+    <winner_full_name>Connor McDavid</winner_full_name>
+    <prize_amount>4200.0</prize_amount>
+    <winner_earnings>2520.0</winner_earnings>
+  </tournament>
+
+  <tournament>
+    <tournament_name>Stanley Final Match</tournament_name>
+    <held_on>2025-06-12T00:00:00</held_on>
+    <sport_name>Хоккей</sport_name>
+    <winner_full_name>Sidney Crosby</winner_full_name>
+    <prize_amount>6800.0</prize_amount>
+    <winner_earnings>4080.0</winner_earnings>
+  </tournament>
+
+  <tournament>
+    <tournament_name>Cycling Tour</tournament_name>
+    <held_on>2025-07-28T00:00:00</held_on>
+    <sport_name>Велоспорт</sport_name>
+    <winner_full_name>Tadej Pogacar</winner_full_name>
+    <prize_amount>3300.0</prize_amount>
+    <winner_earnings>1980.0</winner_earnings>
+  </tournament>
+
+  <tournament>
+    <tournament_name>Mountain Bike Cup</tournament_name>
+    <held_on>2025-08-19T00:00:00</held_on>
+    <sport_name>Велоспорт</sport_name>
+    <winner_full_name>Mathieu van der Poel</winner_full_name>
+    <prize_amount>2400.0</prize_amount>
+    <winner_earnings>1440.0</winner_earnings>
+  </tournament>
+
+  <tournament>
+    <tournament_name>Ski World Championship</tournament_name>
+    <held_on>2025-01-18T00:00:00</held_on>
+    <sport_name>Лыжи</sport_name>
+    <winner_full_name>Johannes Klaebo</winner_full_name>
+    <prize_amount>2100.0</prize_amount>
+    <winner_earnings>1260.0</winner_earnings>
+  </tournament>
+
+  <tournament>
+    <tournament_name>Biathlon Classic</tournament_name>
+    <held_on>2025-02-03T00:00:00</held_on>
+    <sport_name>Биатлон</sport_name>
+    <winner_full_name>Johannes Boe</winner_full_name>
+    <prize_amount>2300.0</prize_amount>
+    <winner_earnings>1380.0</winner_earnings>
+  </tournament>
+
+  <tournament>
+    <tournament_name>Table Tennis Open</tournament_name>
+    <held_on>2025-03-22T00:00:00</held_on>
+    <sport_name>Настольный теннис</sport_name>
+    <winner_full_name>Ma Long</winner_full_name>
+    <prize_amount>1400.0</prize_amount>
+    <winner_earnings>840.0</winner_earnings>
+  </tournament>
+
+  <tournament>
+    <tournament_name>Badminton Masters</tournament_name>
+    <held_on>2025-04-05T00:00:00</held_on>
+    <sport_name>Бадминтон</sport_name>
+    <winner_full_name>Viktor Axelsen</winner_full_name>
+    <prize_amount>1700.0</prize_amount>
+    <winner_earnings>1020.0</winner_earnings>
+  </tournament>
+
+  <tournament>
+    <tournament_name>Golf Masters</tournament_name>
+    <held_on>2025-04-14T00:00:00</held_on>
+    <sport_name>Гольф</sport_name>
+    <winner_full_name>Scottie Scheffler</winner_full_name>
+    <prize_amount>6200.0</prize_amount>
+    <winner_earnings>3720.0</winner_earnings>
+  </tournament>
+
+  <tournament>
+    <tournament_name>Darts Premier League</tournament_name>
+    <held_on>2025-05-02T00:00:00</held_on>
+    <sport_name>Дартс</sport_name>
+    <winner_full_name>Luke Littler</winner_full_name>
+    <prize_amount>1300.0</prize_amount>
+    <winner_earnings>780.0</winner_earnings>
+  </tournament>
+
+  <tournament>
+    <tournament_name>Esports Global Cup</tournament_name>
+    <held_on>2025-11-22T00:00:00</held_on>
+    <sport_name>Киберспорт</sport_name>
+    <winner_full_name>Lee Sang-hyeok</winner_full_name>
+    <prize_amount>10000.0</prize_amount>
+    <winner_earnings>6000.0</winner_earnings>
+  </tournament>
+</tournaments>
